@@ -24,3 +24,7 @@ p{
     margin-left :5px;
     margin-right: 3px;
 }
+.btn:hover{
+    background-color: aqua;
+    color:black;
+}
